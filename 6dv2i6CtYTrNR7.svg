@@ -1,0 +1,20 @@
+<?xml version="1.0" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.2" baseProfile="tiny" width="256" height="170" viewBox="0 0 256 170">
+<rect x="0" y="0" width="256" height="170" id="0" fill="rgb(105,93,80)" fill-opacity="1" />
+<polygon points="251,94 178,51 126,145" id="1" fill="rgb(235,220,197)" fill-opacity="0.501961" />
+<polygon points="15,141 92,106 11,46" id="2" fill="rgb(239,218,208)" fill-opacity="0.501961" />
+<polygon points="135,0 232,82 256,0" id="3" fill="rgb(0,0,0)" fill-opacity="0.501961" />
+<polygon points="155,0 123,121 88,0" id="4" fill="rgb(211,190,150)" fill-opacity="0.501961" />
+<polygon points="110,108 121,170 0,169" id="5" fill="rgb(0,0,0)" fill-opacity="0.501961" />
+<polygon points="93,0 0,0 31,71" id="6" fill="rgb(0,22,61)" fill-opacity="0.501961" />
+<polygon points="0,70 0,109 131,75" id="7" fill="rgb(219,196,174)" fill-opacity="0.501961" />
+<polygon points="50,44 86,133 91,45" id="8" fill="rgb(66,33,4)" fill-opacity="0.501961" />
+<polygon points="156,13 159,61 252,0" id="9" fill="rgb(0,0,0)" fill-opacity="0.501961" />
+<polygon points="0,165 22,133 68,170" id="10" fill="rgb(0,0,0)" fill-opacity="0.501961" />
+<polygon points="144,103 120,164 146,159" id="11" fill="rgb(242,224,204)" fill-opacity="0.501961" />
+<polygon points="50,19 122,21 128,36" id="12" fill="rgb(31,2,0)" fill-opacity="0.501961" />
+<polygon points="176,75 143,73 140,105" id="13" fill="rgb(5,0,0)" fill-opacity="0.501961" />
+<polygon points="191,107 168,170 155,121" id="14" fill="rgb(53,46,38)" fill-opacity="0.501961" />
+<polygon points="159,48 84,116 98,28" id="15" fill="rgb(183,153,108)" fill-opacity="0.501961" />
+<polygon points="177,108 167,51 190,51" id="16" fill="rgb(240,222,195)" fill-opacity="0.501961" />
+</svg>
