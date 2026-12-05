@@ -1,0 +1,12 @@
+<?xml version="1.0" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.2" baseProfile="tiny" width="256" height="192" viewBox="0 0 256 192">
+<rect x="0" y="0" width="256" height="192" id="0" fill="rgb(163,150,119)" fill-opacity="1" />
+<circle cx="160" cy="172" r="20" id="1" fill="rgb(0,0,0)" fill-opacity="0.501961" />
+<circle cx="218" cy="151" r="18" id="2" fill="rgb(0,0,0)" fill-opacity="0.501961" />
+<circle cx="3" cy="101" r="51" id="3" fill="rgb(255,237,150)" fill-opacity="0.501961" />
+<circle cx="255" cy="68" r="25" id="4" fill="rgb(0,0,0)" fill-opacity="0.501961" />
+<circle cx="79" cy="135" r="18" id="5" fill="rgb(0,0,0)" fill-opacity="0.501961" />
+<circle cx="91" cy="175" r="17" id="6" fill="rgb(0,0,0)" fill-opacity="0.501961" />
+<circle cx="150" cy="105" r="27" id="7" fill="rgb(247,252,255)" fill-opacity="0.501961" />
+<circle cx="192" cy="94" r="17" id="8" fill="rgb(0,0,0)" fill-opacity="0.501961" />
+</svg>
